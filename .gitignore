@@ -1,0 +1,19 @@
+# Gradle & Android Studio
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.kotlin/
+
+# Keystores & secrets (never commit API keys or signing keys)
+*.jks
+*.keystore
+secrets.properties
+
+# OS files
+.DS_Store
+Thumbs.db

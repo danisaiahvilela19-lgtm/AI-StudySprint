@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI StudySprint</string>
+    <string name="home_greeting">Welcome back, Scholar</string>
+    <string name="home_greeting_subtitle">Stay focused and build momentum for your upcoming exams.</string>
+    <string name="hero_badge">EXAM PREP DASHBOARD</string>
+    <string name="hero_title">Ready for your next exam?</string>
+    <string name="hero_subtitle">Turn your syllabus into a clear study sprint with guided sessions and practice checks.</string>
+    <string name="cta_create_study_sprint">Create Study Sprint</string>
+    <string name="stat_active_sprints">Active Sprints</string>
+    <string name="stat_completed_sprints">Completed Sprints</string>
+    <string name="section_recent_study_plans">Recent Study Plans</string>
+    <string name="action_view_history">History</string>
+    <string name="empty_plans_title">No saved study plans yet</string>
+    <string name="empty_plans_description">Your study sprints will appear here once you create and save a plan.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+
+    <!-- Create Study Sprint Screen -->
+    <string name="create_sprint_title">Create Study Sprint</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_select_exam_date">Select exam date</string>
+    <string name="create_sprint_intro_title">Plan your study sprint</string>
+    <string name="create_sprint_intro_subtitle">Fill in your exam details below so your study schedule can be tailored to your timeline.</string>
+    <string name="section_exam_details">Exam Details</string>
+    <string name="section_study_preferences">Study Preferences</string>
+
+    <string name="label_subject_name">Subject Name</string>
+    <string name="placeholder_subject_name">e.g., Data Structures &amp; Algorithms</string>
+    <string name="error_subject_required">Please enter a subject name.</string>
+
+    <string name="label_exam_date">Exam Date</string>
+    <string name="placeholder_exam_date">Select exam date</string>
+    <string name="error_exam_date_required">Please select your exam date.</string>
+    <string name="date_picker_confirm">Select</string>
+    <string name="date_picker_cancel">Cancel</string>
+
+    <string name="label_topics_to_review">Topics to Review</string>
+    <string name="placeholder_topics_to_review">List key chapters, modules, or concepts to cover…</string>
+    <string name="error_topics_required">Please enter at least one topic to review.</string>
+
+    <string name="label_available_hours">Available Study Hours (per day)</string>
+    <string name="placeholder_available_hours">e.g., 2.5</string>
+    <string name="suffix_hours_per_day">hrs/day</string>
+    <string name="error_hours_required">Please enter your available study hours per day.</string>
+    <string name="error_hours_invalid">Enter a valid number greater than 0 and up to 24 hours.</string>
+
+    <string name="label_difficulty_level">Difficulty Level</string>
+    <string name="placeholder_difficulty_level">Select difficulty level</string>
+    <string name="error_difficulty_required">Please select a difficulty level.</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+
+    <string name="cta_generate_study_plan">Generate Study Plan</string>
+    <string name="validation_summary_missing">Please complete all required fields highlighted above.</string>
+    <string name="sprint_form_validated_message">Study sprint details validated. AI plan generation will be connected in the next development step.</string>
+
+    <!-- Study History Screen -->
+    <string name="history_title">Study History</string>
+    <string name="history_subtitle">View and revisit your previous study plans and completed sprints here.</string>
+    <string name="history_empty_title">No study plans yet</string>
+    <string name="history_empty_description">When you create and save a study sprint, your past study plans will appear here for easy review.</string>
+    <string name="history_loading">Loading saved study plans…</string>
+    <string name="history_error_title">Could not load study history</string>
+    <string name="cd_delete_study_plan">Delete study plan</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Gemini Generation & Result Screen -->
+    <string name="generating_study_plan">Generating your personalized study plan…</string>
+    <string name="generating_study_plan_subtitle">Building your schedule, study activities, and 5 practice questions.</string>
+    <string name="error_generation_title">Could not generate study plan</string>
+    <string name="action_retry">Retry</string>
+    <string name="study_plan_result_title">Study Plan</string>
+    <string name="section_personalized_schedule">Personalized Schedule</string>
+    <string name="section_recommended_activities">Recommended Activities</string>
+    <string name="section_practice_questions">Practice Questions</string>
+    <string name="label_question_number">Question %1$d</string>
+    <string name="action_show_answer">Show Answer</string>
+    <string name="action_hide_answer">Hide Answer</string>
+    <string name="label_answer">Answer</string>
+    <string name="label_explanation">Explanation</string>
+    <string name="action_back_to_home">Back to Home</string>
+    <string name="meta_hours_per_day">%1$s hrs/day</string>
+    <string name="meta_duration_minutes">%1$d min</string>
+</resources>
